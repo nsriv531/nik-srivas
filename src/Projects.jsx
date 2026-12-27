@@ -104,6 +104,15 @@ function Projects() {
         ]}
       />
 
+      <Project
+        title = "Project Starveil"
+        description = "Project Starveil (Pokémon Starveil) is an unofficial, fan-made 3D RPG built in Unity with C#, using Blender for 3D work. Building on Pokémon HeartGold and SoulSilver, it aims to bring an original story to an open world spanning Johto, Kanto, Hoenn, Sinnoh and Unova. Players start in New Bark Town as Ethan or Lyra, challenge the Johto League, and follow the legend of the Starbearer."
+        tags={["C#", "Unity", "Blender"]}
+        link="https://pkmn-starveil-website.vercel.app/"
+        projectimage="https://pkmn-starveil-website.vercel.app/pokemon-starveil.png"
+        imageFit="object-contain"
+      />
+
       {/* <Project
         title = "Attune"
         description = "Attune is a mobile focus session app built on the Cue → Focus → Reward → Reflection → Smart Suggestion loop. It features an avatar companion named Sage, distraction detection, flash cards, and AI-powered study cycle insights, along with Spotify integration for background playback during focus sessions. Built with a team of 4 using React Native (Expo) with a Convex backend."
