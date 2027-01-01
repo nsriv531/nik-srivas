@@ -103,7 +103,7 @@ function Projects() {
           { label: "GitHub", url: "https://github.com/nsriv531/Bayline" },
         ]}
       />
-
+{/* 
       <Project
         title = "Project Starveil"
         description = "Project Starveil (Pokémon Starveil) is an unofficial, fan-made 3D RPG built in Unity with C#, using Blender for 3D work. Building on Pokémon HeartGold and SoulSilver, it aims to bring an original story to an open world spanning Johto, Kanto, Hoenn, Sinnoh and Unova."
@@ -111,7 +111,7 @@ function Projects() {
         link="https://pkmn-starveil-website.vercel.app/"
         projectimage="https://pkmn-starveil-website.vercel.app/pokemon-starveil.png"
         imageFit="object-contain"
-      />
+      /> */}
 
       {/* <Project
         title = "Attune"
